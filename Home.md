@@ -5,8 +5,8 @@
 The MAX31855 comes in a small SOIC package, but is also available as a breakout board. The [Digilent Pmod TC1](http://store.digilentinc.com/pmodtc1-k-type-thermocouple-module-with-wire/) is a 3.3V version, while the [Adafruit MAX31855 breakout](https://www.adafruit.com/product/269) is 5V compatible.
 
 ## Temperature sensing
-The MAX31855 uses SPI and, when selected, sends a 4 byte buffer which can be decoded to show faults, the ambient die-temperature (cold-junction) and the thermocouple temperature. It does not have any settings or data input, making the library simple.  Temperatures are returned in degrees Celsius and in accuracy of the thermocouple temperature ±0.2°C over a range from -200°C to 700°C depending on thermocouple type. The K-Type thermocouple used for developing this library gives a range of -73°C to 482°C.
-The ambient temperature is affected by die and board temperature and will generally be above actual ambient room temperature.
+The MAX31855 uses SPI and, when selected, sends a 4 byte buffer which can be decoded to show faults, the ambient die-temperature (cold-junction) and the thermocouple temperature. It does not have any settings or data input, making the library simple.  Temperatures are returned in degrees Celsius and the accuracy of the thermocouple temperature is ±0.2°C over a range from -200°C to 700°C depending on the thermocouple type. The K-Type thermocouple used for developing this library gives a range of -73°C to 482°C.
+The ambient temperature reading is affected by die and PCB temperature and will generally be above actual ambient room temperature.
 
 ## Hardware Layout
 <img src="https://github.com/SV-Zanshin/MAX31855/blob/master/Images/MAX31855_bb.png" width="50%"/>
