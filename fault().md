@@ -9,7 +9,10 @@ This function returns 0 when no fault is detected in the MAX31855 setup, otherwi
 ***
 
 ### Example:
-    MCP31855 device;
+    #include <MAX31855.h> // MAX31855 Thermocouple Library
+    ...
+    const uint8_t CS_PIN = 2;
+    MAX31855_Class device;
     ...
     device.begin();
     int32_t ambientTemperature = device.readAmbient();
