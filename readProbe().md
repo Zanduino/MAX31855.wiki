@@ -5,7 +5,10 @@ This function returns a signed 32 bit integer which represents the probe tempera
 ***
 
 ### Example:
-    MCP31855 device;
+    #include <MAX31855.h> // MAX31855 Thermocouple Library
+    ...
+    const uint8_t CS_PIN = 2;
+    MAX31855_Class device;
     ...
     device.begin();
     int32_t probeTemperature = device.readProbe();
