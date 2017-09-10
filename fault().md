@@ -6,6 +6,7 @@ This function returns 0 when no fault is detected in the MAX31855 setup, otherwi
 * 1 Thermocouple wire is not connected
 * 2 Thermocouple is short-circuited to GROUND
 * 4 Thermocouple is short-circuited to VCC (positive current)
+
 ***
 
 ### Example:
