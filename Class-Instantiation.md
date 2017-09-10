@@ -15,6 +15,6 @@ When using software SPI all 3 lines need to be defined, the CS and SCK lines are
 ### Example:
 
     const uint8_t CS_PIN = 2;
-    MCP31855 thermocouple();
+    MAX31855 thermocouple();
     ...
     thermocouple.begin(CS_PIN);
