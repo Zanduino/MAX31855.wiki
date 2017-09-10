@@ -7,7 +7,10 @@ Note that the temperature is that of the die, which is going to be warmer than t
 ***
 
 ### Example:
-    MCP31855 device;
+    #include <MAX31855.h> // MAX31855 Thermocouple Library
+    ...
+    const uint8_t CS_PIN = 2;
+    MAX31855_Class device;
     ...
     device.begin();
     int32_t ambientTemperature = device.readAmbient();
