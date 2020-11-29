@@ -9,6 +9,8 @@ This function returns 0 when no fault is detected in the MAX31855 setup, otherwi
 
 ***
 
+Note that the fault codes are cumulative bit values, so an error code of 3 would be the sum of errors 1 and 2.
+
 ### Example:
     #include <MAX31855.h> // MAX31855 Thermocouple Library
     ...
