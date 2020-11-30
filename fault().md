@@ -23,5 +23,8 @@ Note that the fault codes are cumulative bit values, so an error code of 3 would
     if (faultCode) {
       Serial.print("Probe has error number ");
       Serial.println(faultCode);
+      if (faultCode & 1) { Serial.println(F("Fault: Wire not connected")); }
+      if (faultCode & 2) { Serial.println(F("Fault: Short-circuited to Ground (negative)")); }
+      if (faultCode & 4) { Serial.println(F("Fault: Short-circuited to VCC (positive)")); }
     } // of if-then fault
     ...    
