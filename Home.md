@@ -1,5 +1,5 @@
-# MAX31855 library<br>[![Build Status](https://travis-ci.org/SV-Zanshin/MAX31855.svg?branch=master)](https://travis-ci.org/SV-Zanshin/MAX31855) [![DOI](https://www.zenodo.org/badge/100047040.svg)](https://www.zenodo.org/badge/latestdoi/100047040) [![arduino-library-badge](https://www.ardu-badge.com/badge/MAX31855.svg?)](https://www.ardu-badge.com/MAX31855)  [![Doxygen](https://github.com/SV-Zanshin/BME680/blob/master/Images/Doxygen-complete.svg)](https://sv-zanshin.github.io/MAX31855/html/index.html)
-<img src="https://github.com/SV-Zanshin/MAX31855/blob/master/Images/Digilent_Pmod_TC1.png" width="175" align="right"/> *Arduino* library for using the [Maxim Integrated MAX31855](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/MAX31855.html) cold-junction compensated thermocouple to digital sensor.
+# MAX31855 library<br>
+<img src="https://github.com/Zanduino/MAX31855/blob/master/Images/Digilent_Pmod_TC1.png" width="175" align="right"/> *Arduino* library for using the [Maxim Integrated MAX31855](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/MAX31855.html) cold-junction compensated thermocouple to digital sensor.
 
 ## Breakout boards
 The MAX31855 comes in a small SOIC package, but is also available as a breakout board. The [Digilent Pmod TC1](http://store.digilentinc.com/pmodtc1-k-type-thermocouple-module-with-wire/) is a 3.3V version, while the [Adafruit MAX31855 breakout](https://www.adafruit.com/product/269) is 5V compatible.
@@ -9,4 +9,4 @@ The MAX31855 uses SPI and, when selected, sends a 4 byte buffer which can be dec
 The ambient temperature reading is affected by die and PCB temperature and will generally be above actual ambient room temperature.
 
 ## Hardware Layout
-<img src="https://github.com/SV-Zanshin/MAX31855/blob/master/Images/MAX31855_bb.png" width="50%"/>
+<img src="https://github.com/Zanduino/MAX31855/blob/master/Images/MAX31855_bb.png" width="50%"/>

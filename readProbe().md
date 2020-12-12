@@ -1,7 +1,7 @@
 ***
 probeTemperature = **readProbe();**  
 ***
-This function returns a signed 32 bit integer which represents the probe temperature in milli-degrees Celsius. To get degrees Celsius just divide by 1000, e.g. a temperature value of "31530" represents 31.53°C.  This is done so that floating point calculations can be avoided while still keeping the device's precision. If the probe has an error the value returned will be **INT32_MAX** and the fault code can be read using [fault()](https://github.com/SV-Zanshin/MAX31855/wiki/fault()).
+This function returns a signed 32 bit integer which represents the probe temperature in milli-degrees Celsius. To get degrees Celsius just divide by 1000, e.g. a temperature value of "31530" represents 31.53°C.  This is done so that floating point calculations can be avoided while still keeping the device's precision. If the probe has an error the value returned will be **INT32_MAX** and the fault code can be read using [fault()](https://github.com/Zanduino/MAX31855/wiki/fault()).
 ***
 
 ### Example:
